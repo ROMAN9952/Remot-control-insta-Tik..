@@ -1,0 +1,24 @@
+{
+  "mappings": {
+    "point_up": "next_reel",
+    "point_down": "prev_reel",
+    "thumbs_up": "like",
+    "open_palm": "toggle_play",
+    "closed_fist": "go_back",
+    "pinch": "volume_control",
+    "victory": "toggle_mute"
+  },
+  "enabledApps": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true,
+    "facebook": true
+  },
+  "holdMs": 320,
+  "minConfidence": 0.65,
+  "cooldownMs": 750,
+  "volumeSensitivity": 1.5,
+  "soundEnabled": true,
+  "hapticsEnabled": true,
+  "mirrorCamera": true
+}
